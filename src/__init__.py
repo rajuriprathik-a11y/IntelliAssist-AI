@@ -1,0 +1,1 @@
+"""IntelliAssist AI core package."""
