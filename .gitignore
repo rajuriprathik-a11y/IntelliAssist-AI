@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets & environment
+.env
+.streamlit/secrets.toml
+
+# Local caches / temporary files
+.DS_Store
+*.log
+*.tmp
+
+# Submission archive & large video/audio exports (hosted in Google Drive)
+*.zip
+*.mp4
+*.mp3
